@@ -1,0 +1,10 @@
+seed: 42
+train_end: 30
+validation_end: 39
+precision_at_k: 100
+false_negative_cost: 20.0
+false_positive_cost: 1.0
+synthetic_nodes: 6000
+synthetic_features: 24
+graphsage_epochs: 18
+graphsage_hidden_dim: 48

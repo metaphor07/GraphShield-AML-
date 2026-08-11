@@ -1,0 +1,13 @@
+{
+  "source": "Hugging Face mirror of the Elliptic Bitcoin dataset",
+  "classes_file_rows": 203769,
+  "label_counts": {
+    "unknown": 157205,
+    "licit_2": 42019,
+    "illicit_1": 4545
+  },
+  "edge_file_rows": 234355,
+  "duplicate_edges": 0,
+  "self_loops": 0,
+  "note": "The labels and edge list were downloaded and checked directly. The 690 MB feature matrix could not be retrieved inside this execution environment; the repository includes a direct official-mirror downloader and a complete deterministic verification run."
+}

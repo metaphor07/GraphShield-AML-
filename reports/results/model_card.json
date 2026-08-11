@@ -1,0 +1,11 @@
+{
+  "data_mode": "real",
+  "intended_use": "Investigation-prioritisation prototype",
+  "limitations": [
+    "Does not establish criminal activity",
+    "Unknown labels are excluded from supervised loss",
+    "Synthetic mode metrics are verification-only",
+    "Real deployment requires point-in-time feature availability and governance"
+  ],
+  "model_name": "random_forest_graph_enriched"
+}

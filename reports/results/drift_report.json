@@ -1,0 +1,153 @@
+{
+  "features": {
+    "feature_001": {
+      "psi": 0.005985193864216829,
+      "ks_statistic": 0.01571090195100667,
+      "ks_pvalue": 0.9741825879751358,
+      "drift_flag": false
+    },
+    "feature_002": {
+      "psi": 0.013009820376247035,
+      "ks_statistic": 0.020634722754027123,
+      "ks_pvalue": 0.820297729797015,
+      "drift_flag": false
+    },
+    "feature_003": {
+      "psi": 0.22755926984105812,
+      "ks_statistic": 0.20181521090640334,
+      "ks_pvalue": 3.766708410426413e-33,
+      "drift_flag": true
+    },
+    "feature_004": {
+      "psi": 0.32012417325365894,
+      "ks_statistic": 0.23804463005672255,
+      "ks_pvalue": 4.4824431184755836e-46,
+      "drift_flag": true
+    },
+    "feature_005": {
+      "psi": 0.014807584259774843,
+      "ks_statistic": 0.03945022751355731,
+      "ks_pvalue": 0.11170869272049645,
+      "drift_flag": false
+    },
+    "feature_006": {
+      "psi": 0.015912145398015283,
+      "ks_statistic": 0.03429043374502453,
+      "ks_pvalue": 0.22506142427526393,
+      "drift_flag": false
+    },
+    "feature_007": {
+      "psi": 0.014186694326240685,
+      "ks_statistic": 0.03429533129713894,
+      "ks_pvalue": 0.22492255648559079,
+      "drift_flag": false
+    },
+    "feature_008": {
+      "psi": 0.012875203921476525,
+      "ks_statistic": 0.034119464653030694,
+      "ks_pvalue": 0.22994658704590296,
+      "drift_flag": false
+    },
+    "feature_009": {
+      "psi": 0.007644945784940021,
+      "ks_statistic": 0.022766048387814892,
+      "ks_pvalue": 0.7181269811127409,
+      "drift_flag": false
+    },
+    "feature_010": {
+      "psi": 0.010867563126453877,
+      "ks_statistic": 0.021046117131637298,
+      "ks_pvalue": 0.8015760659757477,
+      "drift_flag": false
+    },
+    "feature_011": {
+      "psi": 0.006936837465441653,
+      "ks_statistic": 0.026665835566913917,
+      "ks_pvalue": 0.5216670618984777,
+      "drift_flag": false
+    },
+    "feature_012": {
+      "psi": 0.009344425061837823,
+      "ks_statistic": 0.021158315598258252,
+      "ks_pvalue": 0.7963735186826884,
+      "drift_flag": false
+    },
+    "feature_013": {
+      "psi": 0.006877252705366645,
+      "ks_statistic": 0.018816395223550993,
+      "ks_pvalue": 0.8940597375519562,
+      "drift_flag": false
+    },
+    "feature_014": {
+      "psi": 0.008644453626822384,
+      "ks_statistic": 0.024885797989332242,
+      "ks_pvalue": 0.6103007055896463,
+      "drift_flag": false
+    },
+    "feature_015": {
+      "psi": 0.006295525948443855,
+      "ks_statistic": 0.017017212669522087,
+      "ks_pvalue": 0.9482655575169121,
+      "drift_flag": false
+    },
+    "feature_016": {
+      "psi": 0.006388177607639278,
+      "ks_statistic": 0.037738755665577335,
+      "ks_pvalue": 0.14249180768384995,
+      "drift_flag": false
+    },
+    "feature_017": {
+      "psi": 0.009741529616314444,
+      "ks_statistic": 0.024414742522328385,
+      "ks_pvalue": 0.6342965293300618,
+      "drift_flag": false
+    },
+    "feature_018": {
+      "psi": 0.00411076762197762,
+      "ks_statistic": 0.016927721035431564,
+      "ks_pvalue": 0.9504081190949508,
+      "drift_flag": false
+    },
+    "feature_019": {
+      "psi": 0.007420195374427843,
+      "ks_statistic": 0.028525124442346908,
+      "ks_pvalue": 0.43514169397046326,
+      "drift_flag": false
+    },
+    "feature_020": {
+      "psi": 0.007666113610656231,
+      "ks_statistic": 0.032527314983838075,
+      "ks_pvalue": 0.2793408605622835,
+      "drift_flag": false
+    },
+    "feature_021": {
+      "psi": 0.0023312273686842398,
+      "ks_statistic": 0.023866661917525223,
+      "ks_pvalue": 0.6622802303278029,
+      "drift_flag": false
+    },
+    "feature_022": {
+      "psi": 0.003224307795900243,
+      "ks_statistic": 0.019617367610261706,
+      "ks_pvalue": 0.863589018603387,
+      "drift_flag": false
+    },
+    "feature_023": {
+      "psi": 0.013606123803602675,
+      "ks_statistic": 0.03688034834952494,
+      "ks_pvalue": 0.1603346760392342,
+      "drift_flag": false
+    },
+    "feature_024": {
+      "psi": 0.006096566781303292,
+      "ks_statistic": 0.025648480423148504,
+      "ks_pvalue": 0.5718301253797707,
+      "drift_flag": false
+    }
+  },
+  "flagged_features": [
+    "feature_003",
+    "feature_004"
+  ],
+  "flagged_fraction": 0.08333333333333333
+}

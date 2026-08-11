@@ -1,0 +1,22 @@
+{
+  "duplicate_edges": 0,
+  "duplicate_transaction_ids": 0,
+  "edge_count": 234355,
+  "edges_with_missing_source": 0,
+  "edges_with_missing_target": 0,
+  "feature_count": 165,
+  "infinite_feature_values": 0,
+  "is_valid": true,
+  "label_counts": {
+    "-1": 157205,
+    "0": 42019,
+    "1": 4545
+  },
+  "missing_feature_values": 0,
+  "missing_labels_after_join": 0,
+  "node_count": 203769,
+  "number_of_time_steps": 49,
+  "self_loops": 0,
+  "time_step_max": 49,
+  "time_step_min": 1
+}
