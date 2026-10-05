@@ -165,7 +165,3 @@ The final test set is used for reporting only after model and threshold choices 
 - Weber et al., *Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks for Financial Forensics*, KDD 2019.
 - PyTorch Geometric `EllipticBitcoinDataset` source and dataset mirror.
 - GraphSAGE: Hamilton, Ying and Leskovec, *Inductive Representation Learning on Large Graphs*, NeurIPS 2017.
-
-## Résumé wording
-
-See [`docs/resume_bullets.md`](docs/resume_bullets.md). Add numerical results only after a successful official-data run.
